@@ -1,3 +1,6 @@
+**歡迎來到 布袋戲互動裝置 的維基頁面！**
+
+
 ## 物料清單
 所有你需要具備的工具、電子材料、3D列印件等，可見[物料清單](https://docs.google.com/spreadsheets/d/1u8G3vyJboXI-Y3cjxOG-QFLHkgTOIldBRjKiVYlQXxE/edit?usp=sharing)
 
