@@ -1,10 +1,12 @@
-**歡迎來到 布袋戲互動裝置 的維基頁面！**
-
+### 歡迎來到 布袋戲互動裝置 的維基頁面！
+－  
 
 ## 物料清單
-所有你需要具備的工具、電子材料、3D列印件等，可見[物料清單](https://docs.google.com/spreadsheets/d/1u8G3vyJboXI-Y3cjxOG-QFLHkgTOIldBRjKiVYlQXxE/edit?usp=sharing)
+所有需要具備的工具、電子材料、3D列印件等，可見[物料清單](https://docs.google.com/spreadsheets/d/1u8G3vyJboXI-Y3cjxOG-QFLHkgTOIldBRjKiVYlQXxE/edit?usp=sharing)
 
 ## 組裝說明
+依循以下3個部分的教學，即可完成組裝：
+
 1.[韌體安裝](https://github.com/ChesterChenTW/Interactive-Glove-Puppetry-Device/wiki/%E9%9F%8C%E9%AB%94%E5%AE%89%E8%A3%9D)
 <p >
   <img 
