@@ -1,6 +1,6 @@
   * [布袋戲互動裝置 | 維基](https://github.com/ChesterChenTW/Interactive-Glove-Puppetry-Device/wiki)
   * [物料清單](https://github.com/ChesterChenTW/Interactive-Glove-Puppetry-Device/wiki#%E7%89%A9%E6%96%99%E6%B8%85%E5%96%AE)
-  * [組裝指示](https://github.com/ChesterChenTW/Interactive-Glove-Puppetry-Device/wiki#%E7%B5%84%E8%A3%9D%E8%AA%AA%E6%98%8E)
+  * [組裝指示](https://github.com/ChesterChenTW/Interactive-Glove-Puppetry-Device/wiki#%E7%B5%84%E8%A3%9D%E6%8C%87%E7%A4%BA)
     * [韌體安裝](https://github.com/ChesterChenTW/Interactive-Glove-Puppetry-Device/wiki/%E9%9F%8C%E9%AB%94%E5%AE%89%E8%A3%9D)
     * [手把組裝](https://github.com/ChesterChenTW/Interactive-Glove-Puppetry-Device/wiki/%E6%89%8B%E6%8A%8A%E7%B5%84%E8%A3%9D)
     * [骨架組裝](https://github.com/ChesterChenTW/Interactive-Glove-Puppetry-Device/wiki/%E9%AA%A8%E6%9E%B6%E7%B5%84%E8%A3%9D)
